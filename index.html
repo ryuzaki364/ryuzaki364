@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Security Profile | Web Application Tester</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for the Dark/Crimson (Death Note) theme -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        // Optional: Could use 'serif' for a classic look, but Inter provides cleaner contrast
+                    },
+                    colors: {
+                        'background': '#0A0A0A',     // Deep Black
+                        'card-bg': '#1A1A1A',        // Dark Charcoal
+                        'accent': '#DC2626',         // Intense Crimson Red
+                        'text-secondary': '#9CA3AF', // Subtle Gray
+                        'text-primary': '#F3F4F6'    // Crisp White
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        
+        /* Minimalist, high-contrast header */
+        .dn-header {
+            border-bottom: 1px solid #262626;
+        }
+
+        /* Profile image placeholder - smaller, thin red border */
+        .profile-image-placeholder {
+            width: 180px;
+            height: 180px;
+            border-radius: 9999px; 
+            background: #1A1A1A;
+            border: 2px solid #DC2626; /* Thin crimson border */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #DC2626;
+            font-size: 0.875rem; /* Smaller text */
+            font-weight: 400;
+            overflow: hidden; 
+        }
+
+        /* Ensure the image fills the circular container */
+        .profile-image-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Ensures the image covers the area without distortion */
+        }
+
+        /* Subtle professional hover effect */
+        .hover-dark-shadow:hover {
+            box-shadow: 0 0 10px rgba(220, 38, 38, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-background text-text-primary font-sans min-h-screen">
+
+    <!-- Header / Navigation Bar (Minimalist and High Contrast) -->
+    <header class="sticky top-0 z-50 bg-background/95 backdrop-blur-sm dn-header">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            
+            <!-- Logo / Name (Sharp, understated text) -->
+            <a href="#home" class="text-xl font-bold text-text-primary tracking-widest hover:text-accent transition duration-300">
+                Ryuzaki364
+            </a>
+
+            <!-- Navigation Links - Smaller font, sharper contrast -->
+            <nav class="flex space-x-4">
+                
+                <!-- The Writeups Link (The Core Focus) -->
+                <a href="/writeups.html" class="text-sm font-medium border border-accent text-accent px-4 py-1.5 rounded-sm hover:bg-accent hover:text-background transition duration-300 transform shadow-md">
+                    WRITEUPS
+                </a>
+        </div>
+    </header>
+
+    <!-- Main Content Area - Narrowed max-width for focus and professionalism -->
+    <main class="container mx-auto px-6 py-16 flex flex-col items-center">
+
+        <!-- 1. Hero Section (Profile Focus) -->
+        <section id="home" class="flex flex-col items-center text-center max-w-2xl pt-8">
+            
+            <!-- Image Placeholder (Circular Profile Pic) -->
+            <div class="profile-image-placeholder mb-8 shadow-xl">
+                <!-- IMPORTANT: Replace the 'src' value below with the URL of your anime image! -->
+                <img src="https://i.pinimg.com/736x/0f/08/51/0f0851ee65f91bed05616f07176fbde6.jpg" 
+                     alt="Professional Profile Picture" 
+                     onerror="this.onerror=null; this.src='https://i.pinimg.com/736x/0f/08/51/0f0851ee65f91bed05616f07176fbde6.jpg';" />
+            </div>
+            
+            <!-- Information Block - Reduced font sizes -->
+            <div class="space-y-3">
+                
+                <h1 class="text-4xl md:text-5xl font-extrabold leading-tight tracking-wider text-text-primary">
+                    JOEL ILAGAN
+                </h1>
+                
+                <!-- Job Title - Thin red accent line for separation -->
+                <h2 class="text-xl font-normal tracking-widest text-accent border-b border-accent pb-2 inline-block">
+                    WEB APPLICATION SECURITY TESTER
+                </h2>
+                
+                <!-- Bio - Smaller, professional paragraph -->
+                <p class="text-text-secondary text-sm md:text-base pt-4 leading-relaxed max-w-xl mx-auto">
+                    Walang kapayapaan, Kung walang kamatayan
+                </p>
+                
+                <div class="flex justify-center space-x-4 pt-6">
+                    <a href="/writeups.html" class="text-sm px-6 py-2 bg-accent text-white font-semibold rounded-sm hover-dark-shadow transition duration-300 transform hover:scale-[1.02]">
+                        VIEW WRITEUP ARCHIVES
+                    </a>
+                </div>
+            </div>
+            
+        </section>
+
+        <!-- Separator Line -->
+        <div class="h-px bg-gray-800/80 my-20 w-full max-w-xl"></div>
+
+    </main>
+
+    <!-- Footer / Contact Section (Minimalist and Focused) -->
+    <footer id="contact" class="bg-card-bg mt-auto py-8 border-t border-gray-800">
+        <div class="container mx-auto px-6 text-center">
+            
+
+            <div class="flex justify-center space-x-12 text-sm font-medium tracking-wide">
+                
+                <!-- Email -->
+                <a href="mailto:joelskieilagan01@gmail.com" class="text-text-secondary hover:text-text-primary transition duration-300">
+                    EMAIL
+                </a>
+                
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/in/ryuksaki" target="_blank" class="text-text-secondary hover:text-text-primary transition duration-300">
+                    LINKEDIN
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
